@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "pack_format": 75,
+    "description": "Billets (paper: billet_5..billet_500) et pièces 1c-50c/1$/2$ (sunflower: piece_1c..piece_2_dollar)"
+  }
+}
